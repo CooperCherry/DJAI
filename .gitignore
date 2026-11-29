@@ -39,3 +39,4 @@ outputs/
 # Baseline audio exports
 notebooks/baselines/**/outputs/
 
+.venv_djai/
