@@ -1,0 +1,31 @@
+from_song,to_song,transition_count,mean_compatibility,max_compatibility,strong_compatibility,exit_positions,entry_positions
+Adobe-Express-LE SSERAFIM - SPAGHETTI (NO.YEAH Flip),Adobe-Express-Talk To You - ANOTR (Lewys Jones 2026 Tech House Edit),598,0.44766222567524167,0.6994230501571663,0.599169762390521,23,26
+Adobe-Express-LE SSERAFIM - SPAGHETTI (NO.YEAH Flip),Lady Gaga - Bad Romance (ILYAA Remix),552,0.5836702326192407,0.7261134553371319,0.7018933990612404,23,24
+Adobe-Express-LE SSERAFIM - SPAGHETTI (NO.YEAH Flip),"Slayyyter, KREAM - Slayyyter x KREAM - Brand New Chanel$ (Leo Empire Tech House Edit)",713,0.537264649241911,0.7021366782904228,0.6612069184379032,23,31
+Adobe-Express-LE SSERAFIM - SPAGHETTI (NO.YEAH Flip),Tove Lo - Talking Body (D VEL Remix),598,0.39509332794343066,0.5933335128482057,0.553649675903806,23,26
+Adobe-Express-LE SSERAFIM - SPAGHETTI (NO.YEAH Flip),Yeah Yeah Yeahs - Heads Will Roll (ZUEZEU Remix) [Extended Mix],253,0.5985029980774612,0.8193017453073829,0.7245975068887943,23,11
+Adobe-Express-Talk To You - ANOTR (Lewys Jones 2026 Tech House Edit),Adobe-Express-LE SSERAFIM - SPAGHETTI (NO.YEAH Flip),598,0.43919030324029845,0.6994230501571663,0.6053373638359959,26,23
+Adobe-Express-Talk To You - ANOTR (Lewys Jones 2026 Tech House Edit),Lady Gaga - Bad Romance (ILYAA Remix),624,0.46025946204333423,0.7022534147958026,0.6392744977080843,26,24
+Adobe-Express-Talk To You - ANOTR (Lewys Jones 2026 Tech House Edit),"Slayyyter, KREAM - Slayyyter x KREAM - Brand New Chanel$ (Leo Empire Tech House Edit)",806,0.45662760194219476,0.7014844466182273,0.5937611602797923,26,31
+Adobe-Express-Talk To You - ANOTR (Lewys Jones 2026 Tech House Edit),Tove Lo - Talking Body (D VEL Remix),676,0.38457028295099777,0.6360429488747683,0.534474653904832,26,26
+Adobe-Express-Talk To You - ANOTR (Lewys Jones 2026 Tech House Edit),Yeah Yeah Yeahs - Heads Will Roll (ZUEZEU Remix) [Extended Mix],286,0.4073168247696002,0.6584156877302587,0.5275597419111153,26,11
+Lady Gaga - Bad Romance (ILYAA Remix),Adobe-Express-LE SSERAFIM - SPAGHETTI (NO.YEAH Flip),552,0.5906564264191047,0.7261281280725889,0.7023108461787133,24,23
+Lady Gaga - Bad Romance (ILYAA Remix),Adobe-Express-Talk To You - ANOTR (Lewys Jones 2026 Tech House Edit),624,0.4727811701000989,0.7022534147958026,0.6150710867638579,24,26
+Lady Gaga - Bad Romance (ILYAA Remix),"Slayyyter, KREAM - Slayyyter x KREAM - Brand New Chanel$ (Leo Empire Tech House Edit)",744,0.673317943272621,0.8391464976339238,0.7917444107510141,24,31
+Lady Gaga - Bad Romance (ILYAA Remix),Tove Lo - Talking Body (D VEL Remix),624,0.45790140244811356,0.6801580512008785,0.6145699345553182,24,26
+Lady Gaga - Bad Romance (ILYAA Remix),Yeah Yeah Yeahs - Heads Will Roll (ZUEZEU Remix) [Extended Mix],264,0.4737010199367499,0.6390613010871024,0.6031382368800023,24,11
+"Slayyyter, KREAM - Slayyyter x KREAM - Brand New Chanel$ (Leo Empire Tech House Edit)",Adobe-Express-LE SSERAFIM - SPAGHETTI (NO.YEAH Flip),713,0.5408907501279528,0.7021366782904228,0.6606702116015459,31,23
+"Slayyyter, KREAM - Slayyyter x KREAM - Brand New Chanel$ (Leo Empire Tech House Edit)",Adobe-Express-Talk To You - ANOTR (Lewys Jones 2026 Tech House Edit),806,0.4723919130964961,0.7014844466182273,0.6040244404745105,31,26
+"Slayyyter, KREAM - Slayyyter x KREAM - Brand New Chanel$ (Leo Empire Tech House Edit)",Lady Gaga - Bad Romance (ILYAA Remix),744,0.6739070200091903,0.8391464976339238,0.7862309546670692,31,24
+"Slayyyter, KREAM - Slayyyter x KREAM - Brand New Chanel$ (Leo Empire Tech House Edit)",Tove Lo - Talking Body (D VEL Remix),806,0.44907701910352443,0.6793323635897759,0.6005896140611663,31,26
+"Slayyyter, KREAM - Slayyyter x KREAM - Brand New Chanel$ (Leo Empire Tech House Edit)",Yeah Yeah Yeahs - Heads Will Roll (ZUEZEU Remix) [Extended Mix],341,0.46009797416673814,0.6736432423821649,0.5865414528932168,31,11
+Tove Lo - Talking Body (D VEL Remix),Adobe-Express-LE SSERAFIM - SPAGHETTI (NO.YEAH Flip),598,0.38965138713637487,0.5933335128482057,0.5565147142403339,26,23
+Tove Lo - Talking Body (D VEL Remix),Adobe-Express-Talk To You - ANOTR (Lewys Jones 2026 Tech House Edit),676,0.38915162421118743,0.6417070723048577,0.5356560916690876,26,26
+Tove Lo - Talking Body (D VEL Remix),Lady Gaga - Bad Romance (ILYAA Remix),624,0.45044306660028355,0.6846932822483596,0.6140740139149305,26,24
+Tove Lo - Talking Body (D VEL Remix),"Slayyyter, KREAM - Slayyyter x KREAM - Brand New Chanel$ (Leo Empire Tech House Edit)",806,0.43985277603899,0.6497386051098907,0.5956790405695417,26,31
+Tove Lo - Talking Body (D VEL Remix),Yeah Yeah Yeahs - Heads Will Roll (ZUEZEU Remix) [Extended Mix],286,0.4724592015057261,0.7105346953117111,0.6487107263236063,26,11
+Yeah Yeah Yeahs - Heads Will Roll (ZUEZEU Remix) [Extended Mix],Adobe-Express-LE SSERAFIM - SPAGHETTI (NO.YEAH Flip),253,0.5755762570297587,0.8193017453073829,0.7153096974389276,11,23
+Yeah Yeah Yeahs - Heads Will Roll (ZUEZEU Remix) [Extended Mix],Adobe-Express-Talk To You - ANOTR (Lewys Jones 2026 Tech House Edit),286,0.3954120409672728,0.6456797015916305,0.5103900683811263,11,26
+Yeah Yeah Yeahs - Heads Will Roll (ZUEZEU Remix) [Extended Mix],Lady Gaga - Bad Romance (ILYAA Remix),264,0.44334805270900957,0.6390613010871024,0.5868455175426145,11,24
+Yeah Yeah Yeahs - Heads Will Roll (ZUEZEU Remix) [Extended Mix],"Slayyyter, KREAM - Slayyyter x KREAM - Brand New Chanel$ (Leo Empire Tech House Edit)",341,0.4322451655305065,0.6736432423821649,0.5711512849604301,11,31
+Yeah Yeah Yeahs - Heads Will Roll (ZUEZEU Remix) [Extended Mix],Tove Lo - Talking Body (D VEL Remix),286,0.4645452119718457,0.7105346953117111,0.6074535404619853,11,26

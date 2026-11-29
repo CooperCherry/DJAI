@@ -1,0 +1,6 @@
+transition_number,source_song,destination_song,source_transition_sample,destination_entry_sample,mix_start_sample,mix_end_sample,mix_start_seconds,mix_end_seconds,overlap_samples,technique,bass_swap_bar,objective_score
+1,Tove Lo - Talking Body (D VEL Remix),"Slayyyter, KREAM - Slayyyter x KREAM - Brand New Chanel$ (Leo Empire Tech House Edit)",3406494,32684,3384578,4056578,76.74780045351474,91.98589569160998,672000,bass_swap,6,0.7837588033306838
+2,"Slayyyter, KREAM - Slayyyter x KREAM - Brand New Chanel$ (Leo Empire Tech House Edit)",Lady Gaga - Bad Romance (ILYAA Remix),4089179,6447934,7441073,8113073,168.73181405895693,183.96990929705214,672000,bass_swap,6,0.8949964206190522
+3,Lady Gaga - Bad Romance (ILYAA Remix),Adobe-Express-LE SSERAFIM - SPAGHETTI (NO.YEAH Flip),8466971,717300,9460110,10132110,214.51496598639457,229.75306122448978,672000,bass_swap,2,0.8729718253598662
+4,Adobe-Express-LE SSERAFIM - SPAGHETTI (NO.YEAH Flip),Yeah Yeah Yeahs - Heads Will Roll (ZUEZEU Remix) [Extended Mix],4077185,1740659,12819995,13491995,290.70283446712017,305.9409297052154,672000,bass_swap,4,0.8850545708310822
+5,Yeah Yeah Yeahs - Heads Will Roll (ZUEZEU Remix) [Extended Mix],Adobe-Express-Talk To You - ANOTR (Lewys Jones 2026 Tech House Edit),3763770,7075493,14843106,15515106,336.57836734693876,351.816462585034,672000,bass_swap,6,0.8155071070517224

@@ -1,0 +1,16 @@
+transition,technique,path,peak
+1,E,outputs\final_mixing_experiments\T01_E.wav,0.6756383776664734
+1,G,outputs\final_mixing_experiments\T01_G.wav,0.550412654876709
+1,H,outputs\final_mixing_experiments\T01_H.wav,0.8737160563468933
+2,E,outputs\final_mixing_experiments\T02_E.wav,0.7015762329101562
+2,G,outputs\final_mixing_experiments\T02_G.wav,0.5773356556892395
+2,H,outputs\final_mixing_experiments\T02_H.wav,0.8176770210266113
+3,E,outputs\final_mixing_experiments\T03_E.wav,0.9759091734886169
+3,G,outputs\final_mixing_experiments\T03_G.wav,0.6985395550727844
+3,H,outputs\final_mixing_experiments\T03_H.wav,1.0347387790679932
+4,E,outputs\final_mixing_experiments\T04_E.wav,0.6646118760108948
+4,G,outputs\final_mixing_experiments\T04_G.wav,0.7668177485466003
+4,H,outputs\final_mixing_experiments\T04_H.wav,0.8481359481811523
+5,E,outputs\final_mixing_experiments\T05_E.wav,0.6688230633735657
+5,G,outputs\final_mixing_experiments\T05_G.wav,0.7110374569892883
+5,H,outputs\final_mixing_experiments\T05_H.wav,0.9569266438484192

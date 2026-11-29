@@ -1,0 +1,7 @@
+playback_index,song_id,source_start_sample,source_end_sample,mix_start_sample,mix_end_sample,fade_in_samples,fade_out_samples,playback_samples,is_first,is_last
+0,Tove Lo - Talking Body (D VEL Remix),21916,4078494,0,4056578,0,672000,4056578,True,False
+1,"Slayyyter, KREAM - Slayyyter x KREAM - Brand New Chanel$ (Leo Empire Tech House Edit)",32684,4761179,3384578,8113073,672000,672000,4728495,False,False
+2,Lady Gaga - Bad Romance (ILYAA Remix),6447934,9138971,7441073,10132110,672000,672000,2691037,False,False
+3,Adobe-Express-LE SSERAFIM - SPAGHETTI (NO.YEAH Flip),717300,4749185,9460110,13491995,672000,672000,4031885,False,False
+4,Yeah Yeah Yeahs - Heads Will Roll (ZUEZEU Remix) [Extended Mix],1740659,4435770,12819995,15515106,672000,672000,2695111,False,False
+5,Adobe-Express-Talk To You - ANOTR (Lewys Jones 2026 Tech House Edit),7075493,10435493,14843106,18203106,672000,336000,3360000,False,True

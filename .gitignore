@@ -1,14 +1,41 @@
+# Audio datasets and generated mixes
+data/audio/
+outputs/
+
+# Baseline binary artifacts
+baselines/**/outputs/
+baselines/**/*.pth
+baselines/**/*.npz
+
+# Python environment and caches
 .venv/
 __pycache__/
 .ipynb_checkpoints/
-data/audio/*
-!data/audio/.gitkeep
+
+# Virtual environment
+.venv/
+
+# Python and Jupyter caches
+__pycache__/
+.ipynb_checkpoints/
+
+# Original audio and processed datasets
+data/audio/
 data/processed/
-*.pyc
-.DS_Store
-data/processed/*
-!data/processed/.gitkeep
+
+# Trained model checkpoints
 models/
-!models/.gitkeep
-models/*
+*.pth
+*.pt
+*.npz
+
+# Generated audio exports
+outputs/
+*.wav
+*.mp3
+*.flac
+*.m4a
+
+# Baseline audio exports
+notebooks/baselines/**/outputs/
 

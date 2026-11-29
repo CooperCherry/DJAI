@@ -1,0 +1,51 @@
+transition,technique,name,path,peak_before_protection,duration_seconds
+1,Baseline,Original V1.0,outputs\complete_technique_comparison\T01_Baseline.wav,0.6666743159294128,30.476190476190474
+1,A,Slower Bass Exchange,outputs\complete_technique_comparison\T01_A.wav,0.6666743159294128,30.476190476190474
+1,B,Higher Bass Crossover,outputs\complete_technique_comparison\T01_B.wav,0.6756383776664734,30.476190476190474
+1,C,Staggered Midrange Exchange,outputs\complete_technique_comparison\T01_C.wav,0.552700400352478,30.476190476190474
+1,D,Combined A + B + C,outputs\complete_technique_comparison\T01_D.wav,0.6285746693611145,30.476190476190474
+1,E,Smooth Extended Bass Isolation,outputs\complete_technique_comparison\T01_E.wav,0.6756383776664734,30.476190476190474
+1,F,Progressive Filter Sweep,outputs\complete_technique_comparison\T01_F.wav,0.5104245543479919,30.476190476190474
+1,G,Beat-Synchronized Echo-Out,outputs\complete_technique_comparison\T01_G.wav,0.5228646397590637,30.476190476190474
+1,H,Loop-Assisted Transition,outputs\complete_technique_comparison\T01_H.wav,0.44403764605522156,30.476190476190474
+1,I,Phrase-Boundary Cut,outputs\complete_technique_comparison\T01_I.wav,0.44403764605522156,30.476190476190474
+2,Baseline,Original V1.0,outputs\complete_technique_comparison\T02_Baseline.wav,0.7045464515686035,30.476190476190474
+2,A,Slower Bass Exchange,outputs\complete_technique_comparison\T02_A.wav,0.7045464515686035,30.476190476190474
+2,B,Higher Bass Crossover,outputs\complete_technique_comparison\T02_B.wav,0.7015762329101562,30.476190476190474
+2,C,Staggered Midrange Exchange,outputs\complete_technique_comparison\T02_C.wav,0.5930165648460388,30.476190476190474
+2,D,Combined A + B + C,outputs\complete_technique_comparison\T02_D.wav,0.5746973752975464,30.476190476190474
+2,E,Smooth Extended Bass Isolation,outputs\complete_technique_comparison\T02_E.wav,0.7015762329101562,30.476190476190474
+2,F,Progressive Filter Sweep,outputs\complete_technique_comparison\T02_F.wav,0.5740978121757507,30.476190476190474
+2,G,Beat-Synchronized Echo-Out,outputs\complete_technique_comparison\T02_G.wav,0.5530152320861816,30.476190476190474
+2,H,Loop-Assisted Transition,outputs\complete_technique_comparison\T02_H.wav,0.5530152320861816,30.476190476190474
+2,I,Phrase-Boundary Cut,outputs\complete_technique_comparison\T02_I.wav,0.5530152320861816,30.476190476190474
+3,Baseline,Original V1.0,outputs\complete_technique_comparison\T03_Baseline.wav,0.8912509679794312,30.476190476190474
+3,A,Slower Bass Exchange,outputs\complete_technique_comparison\T03_A.wav,0.8763614296913147,30.476190476190474
+3,B,Higher Bass Crossover,outputs\complete_technique_comparison\T03_B.wav,0.9759091734886169,30.476190476190474
+3,C,Staggered Midrange Exchange,outputs\complete_technique_comparison\T03_C.wav,0.868870735168457,30.476190476190474
+3,D,Combined A + B + C,outputs\complete_technique_comparison\T03_D.wav,0.9715695977210999,30.476190476190474
+3,E,Smooth Extended Bass Isolation,outputs\complete_technique_comparison\T03_E.wav,0.9759091734886169,30.476190476190474
+3,F,Progressive Filter Sweep,outputs\complete_technique_comparison\T03_F.wav,0.7416569590568542,30.476190476190474
+3,G,Beat-Synchronized Echo-Out,outputs\complete_technique_comparison\T03_G.wav,0.6544918417930603,30.476190476190474
+3,H,Loop-Assisted Transition,outputs\complete_technique_comparison\T03_H.wav,0.6485362648963928,30.476190476190474
+3,I,Phrase-Boundary Cut,outputs\complete_technique_comparison\T03_I.wav,0.6485362648963928,30.476190476190474
+4,Baseline,Original V1.0,outputs\complete_technique_comparison\T04_Baseline.wav,0.6611917018890381,30.476190476190474
+4,A,Slower Bass Exchange,outputs\complete_technique_comparison\T04_A.wav,0.6611917018890381,30.476190476190474
+4,B,Higher Bass Crossover,outputs\complete_technique_comparison\T04_B.wav,0.6646118760108948,30.476190476190474
+4,C,Staggered Midrange Exchange,outputs\complete_technique_comparison\T04_C.wav,0.5983182787895203,30.476190476190474
+4,D,Combined A + B + C,outputs\complete_technique_comparison\T04_D.wav,0.5983182787895203,30.476190476190474
+4,E,Smooth Extended Bass Isolation,outputs\complete_technique_comparison\T04_E.wav,0.6646118760108948,30.476190476190474
+4,F,Progressive Filter Sweep,outputs\complete_technique_comparison\T04_F.wav,0.6306084990501404,30.476190476190474
+4,G,Beat-Synchronized Echo-Out,outputs\complete_technique_comparison\T04_G.wav,0.5983182787895203,30.476190476190474
+4,H,Loop-Assisted Transition,outputs\complete_technique_comparison\T04_H.wav,0.5983182787895203,30.476190476190474
+4,I,Phrase-Boundary Cut,outputs\complete_technique_comparison\T04_I.wav,0.5983182787895203,30.476190476190474
+5,Baseline,Original V1.0,outputs\complete_technique_comparison\T05_Baseline.wav,0.7229414582252502,30.476190476190474
+5,A,Slower Bass Exchange,outputs\complete_technique_comparison\T05_A.wav,0.6909138560295105,30.476190476190474
+5,B,Higher Bass Crossover,outputs\complete_technique_comparison\T05_B.wav,0.6979350447654724,30.476190476190474
+5,C,Staggered Midrange Exchange,outputs\complete_technique_comparison\T05_C.wav,0.6857274174690247,30.476190476190474
+5,D,Combined A + B + C,outputs\complete_technique_comparison\T05_D.wav,0.6356953978538513,30.476190476190474
+5,E,Smooth Extended Bass Isolation,outputs\complete_technique_comparison\T05_E.wav,0.6688230633735657,30.476190476190474
+5,F,Progressive Filter Sweep,outputs\complete_technique_comparison\T05_F.wav,0.7248328328132629,30.476190476190474
+5,G,Beat-Synchronized Echo-Out,outputs\complete_technique_comparison\T05_G.wav,0.6311420202255249,30.476190476190474
+5,H,Loop-Assisted Transition,outputs\complete_technique_comparison\T05_H.wav,0.5334042906761169,30.476190476190474
+5,I,Phrase-Boundary Cut,outputs\complete_technique_comparison\T05_I.wav,0.5334042906761169,30.476190476190474
