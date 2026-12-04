@@ -1,40 +1,98 @@
-# DJAI — local starter
+# DJAI — Autonomous Music Arrangement and Mixing
 
-## Move from Colab to VS Code
+DJAI is an experimental machine learning system designed to autonomously transform a playlist of existing songs into a continuous DJ mix.
 
-1. Extract this ZIP into your desired project folder. Open the **folder** in VS Code.
-2. Install Python 3.11 or 3.12 and the VS Code Python and Jupyter extensions.
-3. In the VS Code terminal, create and activate a virtual environment:
+The system combines variational autoencoders (VAEs), musical theory, digital signal processing (DSP), and sequential search algorithms to make context-dependent musical decisions.
 
-   **macOS/Linux:** `python3 -m venv .venv` then `source .venv/bin/activate`
+Rather than generating new music, DJAI analyzes, arranges, and blends existing musical material to construct a cohesive listening experience without requiring manual transition selection or mixing instructions.
 
-   **Windows PowerShell:** `py -m venv .venv` then `.\.venv\Scripts\Activate.ps1`
+## Project Overview
 
-4. Run `python -m pip install -r requirements.txt`.
-5. Copy your audio files into `data/audio/` (never commit copyrighted audio).
-6. Open `notebooks/DJAI_stage1.ipynb`, choose the `.venv` kernel, and run cells in order.
-7. To create a **new** GitHub repository, run:
+Given a playlist of songs, DJAI autonomously determines:
 
-   `git init`
-   `git add .`
-   `git commit -m "Initialize cleaned DJAI stage 1"`
-   `git branch -M main`
-   `git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git`
-   `git push -u origin main`
+- The order in which songs should be played.
+- How long each song should play.
+- Where transitions should occur.
+- Where playback of incoming songs should begin.
+- Which mixing techniques and parameters should be applied.
+- How musical energy, pacing, and diversity should develop throughout the mix.
 
-   Create the empty repository on GitHub first. If you already have a repository, clone it and copy these files in instead; do not run `git init` in a separate history.
+The project explores how learned representations of musical content can supplement traditional musical knowledge within an autonomous decision-making system.
 
-## Files
+## System Architecture
 
-- `notebooks/DJAI_stage1.ipynb`: clean pipeline + existing scoring functions + candidate generator.
-- `data/audio/`: local audio inputs, ignored by Git.
-- `data/processed/`: generated candidate CSV, ignored by Git.
-- `requirements.txt`: Python dependencies.
+DJAI consists of five primary components:
 
-## Important source limitation
+### 1. Audio Analysis and Preprocessing
 
-The provided notebook ends at a heading for real-audio testing. It does **not** contain the audio rendering implementation mentioned in the conversation. This starter does not claim to render transitions. Keep a backup of the original notebook and migrate any separately stored renderer in a later step.
+Input recordings are analyzed and divided into four-bar musical segments. Handcrafted musical features are extracted, including tempo, beat alignment, harmonic information, RMS energy, and frequency-band profiles.
 
-## Migration notes
+### 2. Variational Autoencoder
 
-Removed: Google Drive mounting, Colab-only paths and pip magics, repeated waveform/envelope exports, exploratory plots, unverified downbeat identification, intermediate CSV exports, and manually assembled track-pair tables. Retained: key estimation and original rhythm/harmonic/energy/phrase scoring functions. Replaced: ingestion and segment construction with a minimal local-path pipeline.
+A convolutional VAE learns 16-dimensional latent representations of musical segments from normalized log-Mel spectrograms.
+
+These learned representations supplement handcrafted musical features in three distinct areas:
+
+- **Transition compatibility:** Measuring learned similarity between outgoing and incoming musical passages.
+- **Adaptive pacing:** Estimating musical development through changes in consecutive latent representations.
+- **Historical diversity:** Evaluating incoming musical material relative to previously played content.
+
+### 3. Autonomous Arrangement Engine
+
+The arrangement engine formulates DJ mixing as a sequential planning and optimization problem.
+
+Candidate actions are evaluated using a multi-objective scoring function incorporating:
+
+- Transition compatibility.
+- Mixing technique suitability.
+- Strategic energy progression.
+- Adaptive musical pacing.
+- Historical musical diversity.
+
+Beam search explores multiple possible arrangements, allowing the system to consider the longer-term consequences of individual musical decisions.
+
+### 4. Mixing Technique Selection
+
+The arranger selects from ten mixing technique families and 24 parameterized configurations, including equal-power crossfading, bass swaps, frequency-specific blending, filter sweeps, echo-assisted transitions, and loop-assisted transitions.
+
+Technique selection considers predicted frequency-band interactions, bass continuity, contextual suitability, and technique variety.
+
+### 5. Audio Rendering
+
+The selected arrangement is converted into an executable playback timeline.
+
+The rendering engine synchronizes and combines the original audio recordings using the selected mixing techniques, gain envelopes, filters, and effects to produce the final continuous mix.
+
+## Evaluation
+
+The system is evaluated through autonomous arrangements generated from multiple input playlists and a decision-level VAE ablation study.
+
+The ablation study examines the functional contribution of learned musical representations by comparing arranger behavior with and without VAE-dependent information.
+
+Experimental results demonstrate that the VAE influences candidate transition rankings, preferred playback durations, historical diversity scores, and selected arrangement actions.
+
+These results establish a measurable contribution to musical decision-making, although further listening experiments are necessary to determine improvements in perceived musical quality.
+
+## Technologies
+
+- Python
+- PyTorch
+- Librosa
+- NumPy
+- SciPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+- Jupyter Notebooks
+
+## Future Development
+
+- Richer latent representations through improved VAE architectures and larger training datasets.
+- Musical structure recognition, including phrase boundaries, breakdowns, buildups, and drops.
+- Instrument-level source separation for more expressive mixing.
+- Learned musical objectives informed by professional DJ mixes and human preferences.
+- More flexible arrangement strategies, transition durations, tempo manipulation, and multi-song layering.
+
+## Project Status
+
+DJAI is a research-oriented proof of concept exploring the intersection of machine learning, music information retrieval, digital signal processing, and autonomous musical decision-making.
